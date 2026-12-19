@@ -1,0 +1,27 @@
+Variable,Data_Type,Description,Analytical_Role,Missing_Count,Unique_Values
+hotel,object,Hotel type (City Hotel or Resort Hotel).,Predictor / descriptive feature,0,2
+is_canceled,int64,"Target: 1 if the booking was cancelled, otherwise 0.",Target,0,2
+lead_time,int64,Days between booking creation and scheduled arrival.,Predictor / descriptive feature,0,731
+arrival_date_year,int64,Scheduled arrival year.,Predictor / descriptive feature,0,3
+arrival_date_month,object,Scheduled arrival month.,Predictor / descriptive feature,0,12
+arrival_date_week_number,int64,Week number of scheduled arrival.,Predictor / descriptive feature,0,53
+arrival_date_day_of_month,int64,Day of month of scheduled arrival.,Predictor / descriptive feature,0,31
+stays_in_weekend_nights,int64,Number of weekend nights booked.,Predictor / descriptive feature,0,17
+stays_in_week_nights,int64,Number of weekday nights booked.,Predictor / descriptive feature,0,33
+adults,int64,Number of adults in the booking.,Predictor / descriptive feature,0,14
+children,int64,Number of children in the booking.,Predictor / descriptive feature,0,5
+babies,int64,Number of babies in the booking.,Predictor / descriptive feature,0,5
+meal,object,Booked meal package/category.,Predictor / descriptive feature,0,6
+country,object,Customer country code; Unknown where missing.,Predictor / descriptive feature,0,178
+market_segment,object,Market segment associated with the booking.,Predictor / descriptive feature,0,9
+distribution_channel,object,Booking distribution channel.,Predictor / descriptive feature,0,6
+is_repeated_guest,int64,"1 if the customer is recorded as a repeated guest, otherwise 0.",Predictor / descriptive feature,0,2
+previous_cancellations,int64,Number of previous bookings cancelled by the customer.,Predictor / descriptive feature,0,15
+previous_bookings_not_canceled,int64,Number of previous bookings not cancelled by the customer.,Predictor / descriptive feature,0,73
+reserved_room_type,object,Room type originally reserved.,Predictor / descriptive feature,0,9
+deposit_type,object,Deposit policy/type associated with the booking.,Predictor / descriptive feature,0,3
+agent,string,Booking agent identifier; Unknown where missing.,Predictor / descriptive feature,0,334
+customer_type,object,Customer type/category.,Predictor / descriptive feature,0,5
+adr,float64,Average daily rate for the booking.,Predictor / descriptive feature,0,9111
+required_car_parking_spaces,int64,Number of car parking spaces requested.,Predictor / descriptive feature,0,5
+total_of_special_requests,int64,Number of special requests made for the booking.,Predictor / descriptive feature,0,6

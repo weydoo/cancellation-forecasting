@@ -1,0 +1,72 @@
+{
+  "dataset": "hotel_bookings_cleaned.csv",
+  "dataset_rows": 87787,
+  "training_rows": 70086,
+  "test_rows": 17701,
+  "train_cancellation_rate": 0.2766743714864595,
+  "test_cancellation_rate": 0.28077509745212137,
+  "number_of_predictor_groups": 82218,
+  "test_group_overlap": 0,
+  "random_seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "threshold": 0.5,
+  "primary_metric": "Brier score",
+  "numeric_features": [
+    "lead_time",
+    "arrival_date_year",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "total_nights",
+    "total_guests"
+  ],
+  "categorical_features": [
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "country",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "agent",
+    "customer_type"
+  ],
+  "logistic_best_params": {
+    "model__C": 1.0
+  },
+  "tree_best_params": {
+    "model__max_depth": 12,
+    "model__min_samples_leaf": 20,
+    "model__min_samples_split": 50
+  },
+  "logistic_mean_cv_brier": 0.15337368891730516,
+  "tree_mean_cv_brier": 0.136187743827318,
+  "python_version": "3.12.14",
+  "sklearn_version": "1.6.1",
+  "booking_time_verification_needed": [
+    "deposit_type",
+    "agent",
+    "customer_type"
+  ],
+  "limits": [
+    "group holdout does not validate future temporal performance",
+    "a 0.50 classification threshold is not revenue-optimal by default"
+  ],
+  "input_sha256": "6c378c125d61cd151515804231020e4fe4ca7c51516e3d2a3dc39ab7c7094741",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.2.3",
+  "elapsed_seconds": 40.124523540987866,
+  "baseline_mean_cv_brier": 0.2001329874332432,
+  "baseline_cv_std_brier": 0.001381585754233858,
+  "cleaning_sensitivity_performed": false,
+  "model_selection": "Minimum development CV Brier; test used for final evaluation"
+}
