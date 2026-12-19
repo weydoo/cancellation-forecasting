@@ -1,6 +1,6 @@
 # Hotel booking cancellation prediction
 
-**Python · scikit-learn · Team project**
+**Python · scikit-learn**
 
 Can a hotel estimate cancellation risk more accurately for individual bookings than it can from historical cancellation rates alone?
 
